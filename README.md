@@ -11,4 +11,8 @@ My LeetCode problem solutions in Java
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/mahi-1605/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+## Linked List
+|  |
+| ------- |
+| [0328-odd-even-linked-list](https://github.com/mahi-1605/leetcode-solutions/tree/master/0328-odd-even-linked-list) |
 <!---LeetCode Topics End-->
