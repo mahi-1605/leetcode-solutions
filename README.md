@@ -33,4 +33,12 @@ My LeetCode problem solutions in Java
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/mahi-1605/leetcode-solutions/tree/master/0143-reorder-list) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/mahi-1605/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/mahi-1605/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
